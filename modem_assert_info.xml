@@ -1,0 +1,2 @@
+12-14 19:55:35   Modem Assert LTE_layer1_adx in file layer1_adx_dsp.c at line 623 exp=0 info=[dsp assert:0x4000,0x35b,0xe210,0x4:LTEDSP: unknown LTE DSP]
+12-19 07:00:54   Modem Assert LTE_layer1_adx in file layer1_adx_dsp.c at line 623 exp=0 info=[dsp assert:0x4000,0x35b,0xe210,0x4:LTEDSP: unknown LTE DSP]
